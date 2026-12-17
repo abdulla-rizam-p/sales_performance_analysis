@@ -41,5 +41,4 @@ An interactive Power BI dashboard analysing synthetic (AI-generated) US retail s
 ## Author
 
 Abdulla Rizam P
-
 LinkedIn: https://www.linkedin.com/in/abdulla-rizam-p
